@@ -17,9 +17,9 @@
     "bin"
   ],
   "scripts": {
-    "build": "node init && tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "start": "node init && tsx src/cli.ts"
+    "start": "tsx src/cli.ts"
   },
   "dependencies": {
     "@dadieng/contracts-client": "workspace:*",

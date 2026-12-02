@@ -12,10 +12,10 @@
   },
   "scripts": {
     "codegen": "envio codegen",
-    "dev": "node init && envio dev",
-    "start": "node init && envio start",
+    "dev": "envio dev",
+    "start": "envio start",
     "stop": "envio stop",
-    "build": "node init && tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
